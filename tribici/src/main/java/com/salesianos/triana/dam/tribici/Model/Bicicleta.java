@@ -6,6 +6,9 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
@@ -24,11 +27,11 @@ public class Bicicleta {
     @Enumerated
     private Estado estado;
 
-    @ManyToOne
+    @OneToMany
     private Estacion estacion;
 
     @ManyToOne
-    private Uso uso;
+    private List<Uso> ListaUso = new ArrayList<>();
 
 
 }

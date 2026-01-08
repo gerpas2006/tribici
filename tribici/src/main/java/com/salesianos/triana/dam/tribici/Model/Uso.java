@@ -26,12 +26,12 @@ public class Uso {
     private LocalDate fechaFin;
     private double coste;
 
-    @ManyToOne
-    private List<Usuario> listaUsuarios = new ArrayList<>();
+    @OneToMany
+    private Usuario usuario;
 
-    @ManyToOne
+    @OneToMany
     private Estacion estacion;
 
-    @ManyToOne
-    private List<Bicicleta> listaBicicletas = new ArrayList<>();
+    @OneToMany
+    private Bicicleta bicicleta;
 }

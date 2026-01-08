@@ -29,9 +29,9 @@ public class Estacion {
     private double coordenadas;
     private Long capacidad;
 
-    @OneToMany
+    @ManyToOne
     private List<Bicicleta> listaBicicletas  = new ArrayList<>();
 
-    @OneToMany
+    @ManyToOne
     private List<Uso> listaUso = new ArrayList<>();
 }

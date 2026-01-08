@@ -6,6 +6,9 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
@@ -23,6 +26,6 @@ public class Usuario {
     private Long pin;
     private double saldo;
 
-    @OneToMany
-    private Uso uso;
+    @ManyToOne
+    private List<Uso> listaUso = new ArrayList<>();
 }
